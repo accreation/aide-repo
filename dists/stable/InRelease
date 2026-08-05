@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 05 Aug 2026 15:20:05 +0000
+Description: Aide — AI environment manager
+Label: Aide
+Origin: Accreation
+Suite: stable
+MD5Sum:
+ 220a5c713d66267b3cda9424ee8233d1              189 Release
+ 7d51d2d0b52391ec299d2271be2c5298             1476 main/binary-amd64/Packages
+ ae5a353f494adec3ca1af284651785fb              721 main/binary-amd64/Packages.gz
+ 7d51d2d0b52391ec299d2271be2c5298             1476 main/binary-arm64/Packages
+ ae5a353f494adec3ca1af284651785fb              721 main/binary-arm64/Packages.gz
+SHA1:
+ b95913a4030f06c0f9fab89e5baa641437fb8fb3              189 Release
+ 0d4f07eccb25d21c29cf7168377dbec94b77a0ba             1476 main/binary-amd64/Packages
+ 242e7874d65a34a11ed11aaf2977f9d0e36f21f2              721 main/binary-amd64/Packages.gz
+ 0d4f07eccb25d21c29cf7168377dbec94b77a0ba             1476 main/binary-arm64/Packages
+ 242e7874d65a34a11ed11aaf2977f9d0e36f21f2              721 main/binary-arm64/Packages.gz
+SHA256:
+ de4c5b71e9a186aab9d52d8312ac5c6d9d028b7f90be68fee865af16825c04b3              189 Release
+ 41b033f0f88f6fa89df635b75cb1f69e71333bfcc8250c885092be8fe2af9944             1476 main/binary-amd64/Packages
+ 10a5f1a40abea8279052f04b304c5a73131cb3b91ce39d64aa9d65c00dc493af              721 main/binary-amd64/Packages.gz
+ 41b033f0f88f6fa89df635b75cb1f69e71333bfcc8250c885092be8fe2af9944             1476 main/binary-arm64/Packages
+ 10a5f1a40abea8279052f04b304c5a73131cb3b91ce39d64aa9d65c00dc493af              721 main/binary-arm64/Packages.gz
+SHA512:
+ 037d48eee285921cb94f2c70f176fa172378cc28aaefaecd31b1a405388bfb13b6374df3388fbb61c5c9fb05cadc0d45880f066424f3dc32cd66c179a982d5ef              189 Release
+ 1af9a16545c9074b945540093a4dd43d43344e26571e7890d0aa133392fd3710ec48833731811f55635a40496dbb44cd318684fa6fc5a749d54ee64666fa4aad             1476 main/binary-amd64/Packages
+ 7acd5693f219a03f8680e1ed0a663a27d3386cb0c20185eeff864a47a12a079300c236f2cd09ef8beadba917d7864e50e735926120bade6ea7315a9ea43ac01f              721 main/binary-amd64/Packages.gz
+ 1af9a16545c9074b945540093a4dd43d43344e26571e7890d0aa133392fd3710ec48833731811f55635a40496dbb44cd318684fa6fc5a749d54ee64666fa4aad             1476 main/binary-arm64/Packages
+ 7acd5693f219a03f8680e1ed0a663a27d3386cb0c20185eeff864a47a12a079300c236f2cd09ef8beadba917d7864e50e735926120bade6ea7315a9ea43ac01f              721 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEwctA8xLmZMzfmF250REqqm/7P4cFAmpzVKUACgkQ0REqqm/7
+P4cjrRAA42eyHAbQrBOVgCyfq58+NLqmL9vUpoXHjIg4zIAfHPrC8EzwTbicsaQA
+6Zw+W+d5YSITd9/dThtMF2BKSlI5Y7PMgdN5ACSyBpsol+MYSIAz8Rt392Fdewzm
+oCaHxejqE2TDt/satx2uY4pInzGmhkm5b7RGZ7dLpRySMHdvL1AlZrRRQJ6EC8YE
+KYDH70AFXFEI0CEQ1t8Hx7+Wx/R/MLNB89gLyXitz13m6nXVOf/fvX7pP+oipL/b
+FYq3caeNnoT2UzlDkh4ji/NsT8S6y0dNjiN48hnuktmvQUzyFPHQTJXot/bSCdeS
+Z2C41kQkhz9b4Qz+94DRNmVdnUHRlTMvw2C9O3NckcK9t2sSLmTybLw1FxYwmXar
+I28mzM1Sy+LEbagjh9Pdp6GixtYcX27MF4ZJsl3dUq7CznK83jHS5/wyu7C2bAsn
+DJgg4aeVI7rBncJBuwQb3wrDKHngy7rEJf3QQtCvuAUm8KIVOEUNVKwZPLDKNrLl
+F6Pv4zhctTClHHlwIM2KVlCTiLx4vQXOY4ANov3RPbukPJiyAvZPrFgD3i9bc9rD
+c5kJKHPVCrusHqdPRImg+RtIh7CQ77FadNfI74ZYPsOpE6PFlRic7o6ET6yg8WrE
+WnRWMfpRARi0RLJYjXZKbKjoSlrQtOTBn3A4PczoGpE41NYQjr4=
+=5lfG
+-----END PGP SIGNATURE-----
