@@ -6,11 +6,11 @@ Section: utils
 Maintainer: Aide Maintainers
 Installed-Size: 6552
 Filename: pool/main/a/aide/aide_0.5.0_amd64.deb
-Size: 2865830
-MD5sum: 88c26cc66b5ddf741f4693ad68a86b84
-SHA1: a6d30da5e930d3a8e310d601fb73d0584cee6aaf
-SHA256: f54160c120900dcb7fddb2c835f574baacb57a3dd1f8feeee7c725307e9869ec
-SHA512: 88d250fb2742f337516c6c6ac65562c7423c2dfdbe6d0c8fae074f67f8d47f5096a7fd412d2e6706784fa11b2399bff1fb04603b17de4d70663e098d13089b24
+Size: 2865836
+MD5sum: f68d0cd54109e91cdfb3dd1278477e7d
+SHA1: df3a33d064c56eeb0c748b99d93bae61a2b141f6
+SHA256: 6baf2bcbef2c7bd96854dc65507dcd09c0a9729bec9cbff9fd9351c3cd42a7d8
+SHA512: bc9bcc53b4700a1f39535abd2d5ad90fcb74abb8062239560e19fc52c0449a9e05ee426cdc2ccf5179ab8fbce59ab7a02f722931c3c3bbd3b5216c7a7c91ac74
 Homepage: https://github.com/accreation/aide
 Description: AI environment manager — check and install tools for your AI provider.
  Reads aide.yaml and verifies that your AI provider and all required
@@ -24,11 +24,11 @@ Section: utils
 Maintainer: Aide Maintainers
 Installed-Size: 6336
 Filename: pool/main/a/aide/aide_0.5.0_arm64.deb
-Size: 2638872
-MD5sum: 5469913404c9474fdb3d0b1d085bde25
-SHA1: 4ce0900a148f159bd43cfa729930af858fbbefaf
-SHA256: e17e1e361435dafbb2f90184059ee2e1359206a7d3ccb426fbe68076fb6f8697
-SHA512: d7e5a1a2aa722dbe8e9739faa4bb9354eef750bbc4c8cebab78bd723e17c23d856fd1bd5f0d7cef6bcef24920d9348a0d18f9372512d854c22673c92bd1aebea
+Size: 2638870
+MD5sum: b8793b3b1b3430ec5b637ee9368bb83f
+SHA1: 21074c509e2e37f7c3e539f870d0d0bb85044d1b
+SHA256: 50407497d00583391253a1ae0ccd06b183a7a89fbb8a8cbd3b9aee4f674c85d6
+SHA512: 1df10b62acb8891e920fd83f929c631cc3e60234105019de636e55d9fd9d7b9b00cdbcbf76ce93fd6b7abce5911d14fe8003b6839ee065771317e08c68d89ef8
 Homepage: https://github.com/accreation/aide
 Description: AI environment manager — check and install tools for your AI provider.
  Reads aide.yaml and verifies that your AI provider and all required
