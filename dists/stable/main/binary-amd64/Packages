@@ -34,3 +34,39 @@ Description: AI environment manager — check and install tools for your AI prov
  Reads aide.yaml and verifies that your AI provider and all required
  tools are installed with correct versions.
 
+Package: aide
+Architecture: amd64
+Version: 0.6.0
+Priority: optional
+Section: utils
+Maintainer: Aide Maintainers
+Installed-Size: 6604
+Filename: pool/main/a/aide/aide_0.6.0_amd64.deb
+Size: 2886056
+MD5sum: d144efae2fb21443a4215723efebdb89
+SHA1: 9b282bac07f0aca00e0d9616f6bc97e22bbce09e
+SHA256: e3ec15615dda46d6da8476748c889883fb992db28c07aef540e56bda81ed6422
+SHA512: fc2118215b11d0888a4913154527e52a1f7ce6fb1936fe2940c08682a7321a6067d6796e41cf760858930aecb50c2861b2477834f9b8df4cd4b3269c615e361c
+Homepage: https://github.com/accreation/aide
+Description: AI environment manager — check and install tools for your AI provider.
+ Reads aide.yaml and verifies that your AI provider and all required
+ tools are installed with correct versions.
+
+Package: aide
+Architecture: arm64
+Version: 0.6.0
+Priority: optional
+Section: utils
+Maintainer: Aide Maintainers
+Installed-Size: 6336
+Filename: pool/main/a/aide/aide_0.6.0_arm64.deb
+Size: 2656434
+MD5sum: 59dd088bc08cbc824fb92d1d5bb15aa7
+SHA1: 341fca6ddca11846359ef88afe46a10e0a66d72e
+SHA256: b78216c74ab456e8f00e83c00a7650a6192c3a270a89af57b0977465958ae800
+SHA512: deff55aac6edea19280814a4d8c41bc3f0103785e202c55e20fe411117fb71a1c964de5bc0a75028232d0c016a7b9609afdae4a96c2f820590f328a2ed6b5fc1
+Homepage: https://github.com/accreation/aide
+Description: AI environment manager — check and install tools for your AI provider.
+ Reads aide.yaml and verifies that your AI provider and all required
+ tools are installed with correct versions.
+
